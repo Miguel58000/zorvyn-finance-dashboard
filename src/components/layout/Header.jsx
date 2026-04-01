@@ -12,16 +12,16 @@ export const Header = ({ title, onMenuClick }) => {
       </button>
       <div className="header-search">
         <Search size={18} className="text-muted" />
-        <input 
-          type="text" 
-          placeholder="Global search" 
+        <input
+          type="text"
+          placeholder="Global search"
           value={filters.search}
           onChange={(e) => setFilters({ ...filters, search: e.target.value })}
         />
       </div>
 
       <div className="header-filters">
-        <button 
+        <button
           className={`high-value-btn ${filters.highValueOnly ? 'active' : ''}`}
           onClick={() => setFilters({ ...filters, highValueOnly: !filters.highValueOnly })}
         >
@@ -29,7 +29,7 @@ export const Header = ({ title, onMenuClick }) => {
           <span>High Value (&gt;$5k)</span>
         </button>
 
-        <select 
+        <select
           value={filters.category}
           onChange={(e) => setFilters({ ...filters, category: e.target.value })}
           className="category-select"
@@ -43,10 +43,10 @@ export const Header = ({ title, onMenuClick }) => {
           <option value="Equipment">Equipment</option>
         </select>
       </div>
-      
+
       <div className="header-actions">
         <div className="role-switcher">
-          <button 
+          <button
             className={`role-btn ${currentRole === 'Viewer' ? 'active' : ''}`}
             onClick={() => setCurrentRole('Viewer')}
             title="Switch to Viewer Role"
@@ -54,7 +54,7 @@ export const Header = ({ title, onMenuClick }) => {
             <Eye size={16} />
             <span>Viewer</span>
           </button>
-          <button 
+          <button
             className={`role-btn ${currentRole === 'Admin' ? 'active' : ''}`}
             onClick={() => setCurrentRole('Admin')}
             title="Switch to Admin Role"
@@ -68,13 +68,13 @@ export const Header = ({ title, onMenuClick }) => {
           <Bell size={20} />
           <span className="badge"></span>
         </button>
-        
+
         <div className="user-profile">
           <div className="avatar">
             <User size={20} />
           </div>
           <div className="user-info">
-            <span className="user-name">Miguel Zorvyn</span>
+            <span className="user-name">Miguel Rodríguez</span>
             <span className="user-role">{currentRole}</span>
           </div>
         </div>
